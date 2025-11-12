@@ -1,0 +1,12 @@
+# Carpeta de Visual Studio
+.vs/
+
+# Archivos y carpetas de binarios y objetos
+bin/
+obj/
+
+# Otros archivos no necesarios en control de versiones
+*.user
+*.suo
+*.cache
+*.log
